@@ -1,0 +1,62 @@
+name: Jekyll Build & Test
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: '3.1'
+        bundler-cache: true
+
+    - name: Install dependencies
+      run: |
+        gem install bundler
+        bundle install
+
+    - name: Build Jekyll site
+      run: bundle exec jekyll build
+      env:
+        JEKYLL_ENV: production
+
+    - name: Test site build
+      run: |
+        if [ ! -d "_site" ]; then
+          echo "Error: _site directory not found"
+          exit 1
+        fi
+
+        if [ ! -f "_site/index.html" ]; then
+          echo "Error: index.html not generated"
+          exit 1
+        fi
+
+        echo "✓ Jekyll site built successfully"
+        echo "✓ Generated $(find _site -type f | wc -l) files"
+
+    - name: Check for build errors
+      run: |
+        if grep -r "Liquid Exception" _site/; then
+          echo "Error: Liquid exceptions found in build"
+          exit 1
+        fi
+        echo "✓ No Liquid exceptions found"
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      if: success()
+      with:
+        name: jekyll-site
+        path: _site/
+        retention-days: 7

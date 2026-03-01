@@ -1,0 +1,57 @@
+name: Link Checker
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+  schedule:
+    # Run weekly on Mondays at 9 AM UTC
+    - cron: '0 9 * * 1'
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: '3.1'
+        bundler-cache: true
+
+    - name: Install dependencies
+      run: |
+        bundle install
+
+    - name: Build Jekyll site
+      run: bundle exec jekyll build
+
+    - name: Check links
+      uses: lycheeverse/lychee-action@v1
+      with:
+        # Check all markdown files and built HTML
+        args: |
+          --verbose
+          --no-progress
+          --exclude-mail
+          --exclude 'linkedin.com'
+          --exclude 'twitter.com'
+          --exclude 'github.com/username'
+          --exclude 'localhost'
+          --exclude '127.0.0.1'
+          --max-redirects 10
+          './**/*.md'
+          './_site/**/*.html'
+        fail: true
+
+    - name: Create Issue on Link Failure
+      if: failure()
+      uses: peter-evans/create-issue-from-file@v5
+      with:
+        title: 'Broken links detected'
+        content-filepath: ./lychee/out.md
+        labels: bug, documentation

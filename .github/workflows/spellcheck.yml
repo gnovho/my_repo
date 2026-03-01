@@ -1,0 +1,91 @@
+name: Spell Check
+
+on:
+  pull_request:
+    branches: [ main ]
+    paths:
+      - '**.md'
+  push:
+    branches: [ main ]
+    paths:
+      - '**.md'
+
+jobs:
+  spellcheck:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Install Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+
+    - name: Install cspell
+      run: npm install -g cspell
+
+    - name: Create cspell config
+      run: |
+        cat > cspell.json << 'EOF'
+        {
+          "version": "0.2",
+          "language": "en",
+          "words": [
+            "Manabie",
+            "Momo",
+            "ekyc",
+            "mlops",
+            "kubernetes",
+            "debezium",
+            "pachyderm",
+            "kserve",
+            "bigquery",
+            "bigtable",
+            "firestore",
+            "dataproc",
+            "dataflow",
+            "pubsub",
+            "opencv",
+            "gcloud",
+            "airflow",
+            "prometheus",
+            "grafana",
+            "nginx",
+            "bazel",
+            "ksql",
+            "pytest",
+            "fintech",
+            "edtech",
+            "Coursera",
+            "rbenv",
+            "autoscaling",
+            "geocoding",
+            "microservice",
+            "microservices",
+            "devops",
+            "kubectl",
+            "hoanhvong",
+            "anhvongho",
+            "linkedin",
+            "github",
+            "PACLING",
+            "VNU",
+            "HCMC",
+            "BSc"
+          ],
+          "ignoreWords": [],
+          "ignorePaths": [
+            "node_modules",
+            "_site",
+            ".git",
+            "Gemfile.lock",
+            "package-lock.json"
+          ]
+        }
+        EOF
+
+    - name: Run spellcheck
+      run: |
+        cspell "**/*.md" --no-progress --show-suggestions
