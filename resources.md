@@ -1,39 +1,85 @@
 ---
 layout: page
-title: Resources
+title: Technical Skills
 permalink: /resources/
 ---
 
-## Helpful Resources
+## Programming Languages
 
-A curated list of resources that I find useful for web development and programming.
+### Familiar
+- **Python** - Primary language for ML/AI development
+- **C++** - Performance-critical applications
+- **Java** - Enterprise applications
+- **Kotlin** - Android and backend development
+- **SQL** - Database queries and analytics
+- **Shell** - Automation and scripting
+- **YAML** - Configuration management
 
-### Jekyll & GitHub Pages
+### Basic
+- **JavaScript** - Frontend development
+- **TypeScript** - Type-safe JavaScript
+- **Scala** - Big data processing
 
-- [Jekyll Documentation](https://jekyllrb.com/docs/)
-- [GitHub Pages Documentation](https://docs.github.com/en/pages)
-- [Jekyll Themes](https://jekyllrb.com/docs/themes/)
-- [Liquid Template Language](https://shopify.github.io/liquid/)
+## Cloud & Data Platforms
 
-### Web Development
+### Google Cloud Platform
+- **BigQuery** - Data warehousing and analytics
+- **BigTable** - NoSQL database
+- **Firestore** - Document database
+- **DataStudio** - Data visualization
+- **Dataproc** - Managed Spark and Hadoop
+- **Dataflow** - Stream and batch processing
+- **PubSub** - Messaging service
+- **GCloud** - Cloud infrastructure
 
-- [MDN Web Docs](https://developer.mozilla.org/)
-- [CSS Tricks](https://css-tricks.com/)
-- [JavaScript.info](https://javascript.info/)
-- [Web.dev](https://web.dev/)
+### Data Processing
+- **Apache Spark** - Large-scale data processing
+- **Apache Airflow** - Workflow orchestration
+- **Kafka** - Stream processing
+- **Debezium** - Change data capture (CDC)
 
-### Learning Platforms
+## MLOps & ML Infrastructure
 
-- [freeCodeCamp](https://www.freecodecamp.org/)
-- [Codecademy](https://www.codecademy.com/)
-- [Coursera](https://www.coursera.org/)
-- [edX](https://www.edx.org/)
+- **MLflow** - Experiment tracking and model registry
+- **Pachyderm** - Data versioning
+- **KServe** - Model serving and autoscaling
+- **Kubeflow** - ML workflows on Kubernetes
 
-### Tools & Utilities
+## DevOps & Infrastructure
 
-- [Git Documentation](https://git-scm.com/doc)
-- [Visual Studio Code](https://code.visualstudio.com/)
-- [GitHub](https://github.com/)
-- [Stack Overflow](https://stackoverflow.com/)
+### Containerization & Orchestration
+- **Docker** - Container platform
+- **Kubernetes** - Container orchestration
+- **Helm** - Kubernetes package manager
 
-Feel free to explore these resources and happy coding!
+### Monitoring & Observability
+- **Prometheus** - Metrics collection
+- **Grafana** - Metrics visualization
+- **Nginx** - Web server and reverse proxy
+
+### Development Tools
+- **Git** - Version control
+- **Bazel** - Build system
+- **Flask** - Python web framework
+
+## Machine Learning & Computer Vision
+
+- **OpenCV** - Computer vision library
+- **TensorFlow / PyTorch** - Deep learning frameworks
+- **scikit-learn** - Traditional ML algorithms
+- **NLP Libraries** - Natural language processing
+
+## Databases
+
+- **SQL databases** - PostgreSQL, MySQL
+- **NoSQL databases** - BigTable, Firestore
+- **Data warehouses** - BigQuery
+
+## Architecture Expertise
+
+- **Microservices Architecture**
+- **Event-Driven Architecture**
+- **Data Pipeline Design**
+- **ML System Design**
+- **Cloud Cost Optimization**
+- **High-Availability Systems**

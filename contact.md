@@ -6,24 +6,27 @@ permalink: /contact/
 
 ## Get In Touch
 
-I'd love to hear from you! Whether you have a question, want to collaborate, or just want to say hello, feel free to reach out.
+I'd love to hear from you! Whether you have a question, want to collaborate on a project, or discuss opportunities in data science and machine learning, feel free to reach out.
 
 ### Contact Information
 
-- **GitHub**: [@username](https://github.com/username)
-- **Email**: your-email@example.com
-- **Twitter**: [@username](https://twitter.com/username)
+- **Email**: [hoanhvong.cv@gmail.com](mailto:hoanhvong.cv@gmail.com)
+- **Phone**: 0356782049
+- **LinkedIn**: [linkedin.com/in/anh-vong-ho-434684177](https://linkedin.com/in/anh-vong-ho-434684177)
+- **GitHub**: [@anhvongho](https://github.com/anhvongho)
 
-### Connect With Me
+### Areas of Interest
 
-You can also find me on:
+I'm particularly interested in discussing:
 
-- LinkedIn
-- Stack Overflow
-- Dev.to
+- Machine Learning Engineering & MLOps
+- Data Pipeline Architecture
+- NLP & Computer Vision applications
+- Cloud Infrastructure Optimization
+- Production ML Systems at Scale
 
 ### Location
 
-Currently based in [Your City, Country]
+Currently based in Ho Chi Minh City, Vietnam
 
-I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+I'm always open to discussing new projects, innovative ideas, or opportunities in data science and AI engineering.

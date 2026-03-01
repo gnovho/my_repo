@@ -1,49 +1,60 @@
 ---
 layout: post
-title: "Welcome to Jekyll!"
+title: "Welcome to My Technical Blog"
 date: 2026-03-01 15:00:00 -0000
-categories: jekyll update
+categories: introduction
 ---
 
-Welcome to my new Jekyll site! This is my first blog post, and I'm excited to share my journey learning Jekyll and GitHub Pages.
+Welcome! I'm Anh Vong Ho, a Data Scientist with 6.5+ years of experience building production ML systems at scale.
 
-## What is Jekyll?
+## What You'll Find Here
 
-Jekyll is a static site generator that transforms plain text into beautiful static websites and blogs. It's perfect for:
+This blog is a space where I share:
 
-- Personal blogs
-- Project documentation
-- Portfolio sites
-- GitHub Pages hosting
+- **Technical deep-dives** into ML engineering and MLOps
+- **Case studies** from real-world projects at Momo and Manabie
+- **Lessons learned** from optimizing systems serving millions of users
+- **Best practices** for building robust, cost-effective AI infrastructure
 
-## Why I Chose Jekyll
+## My Journey
 
-I decided to use Jekyll for several reasons:
+I started in NLP research, publishing at conferences like PACLING 2019. Since then, I've transitioned to building production ML systems, focusing on:
 
-1. **Simple and Fast** - No databases or server-side processing
-2. **Markdown Support** - Write content in easy-to-read Markdown
-3. **GitHub Pages Integration** - Free hosting with automatic deployment
-4. **Customizable** - Full control over design and layout
-5. **Version Control** - Track changes with Git
+- Designing scalable ML platforms (cut cloud costs from $30k to $2k/month)
+- Optimizing data pipelines (70% latency reduction)
+- Building fraud detection systems (<300ms response time)
+- Automating complex scheduling (85% time reduction)
 
-## Getting Started
+## Topics I Cover
 
-Setting up Jekyll was straightforward. The basic steps include:
+**MLOps & Infrastructure**
+- ML platform design
+- Cost optimization strategies
+- Deployment patterns
+- Monitoring and observability
 
-```bash
-gem install jekyll bundler
-jekyll new my-site
-cd my-site
-bundle exec jekyll serve
-```
+**Data Engineering**
+- Streaming architectures (Kafka, Spark)
+- Pipeline optimization
+- Data versioning
+- ETL best practices
 
-## Next Steps
+**Machine Learning**
+- Computer vision applications
+- NLP systems
+- Model serving at scale
+- Production ML patterns
 
-I'm planning to:
+## Let's Connect
 
-- Customize the theme
-- Add more pages and posts
-- Integrate analytics
-- Share tutorials and projects
+I'm always interested in discussing:
+- ML engineering challenges
+- Infrastructure optimization
+- Data pipeline design
+- Production ML best practices
 
-Stay tuned for more updates!
+Feel free to reach out via [email](mailto:hoanhvong.cv@gmail.com) or [LinkedIn](https://linkedin.com/in/anh-vong-ho-434684177).
+
+## Recent Posts
+
+Check out my latest technical articles below, covering everything from building ML platforms to optimizing data pipelines at scale.

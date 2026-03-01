@@ -6,23 +6,16 @@ permalink: /blog/
 
 ## Blog Posts
 
-Welcome to my blog! Here I share thoughts, tutorials, and experiences about web development and technology.
+Welcome to my blog! Here I share insights, technical deep-dives, and lessons learned from building production ML systems.
+
+### Topics
+
+- **MLOps & Infrastructure** - Building scalable ML platforms
+- **Data Engineering** - Designing robust data pipelines
+- **Machine Learning** - From research to production
+- **Cost Optimization** - Reducing cloud costs while scaling
+- **Case Studies** - Real-world ML project experiences
 
 ### Latest Posts
 
-Check out my recent blog posts in the posts section. Topics include:
-
-- Web Development Best Practices
-- Jekyll and Static Site Generators
-- GitHub Pages Tutorial
-- Learning Resources
-- Project Updates
-
-### Categories
-
-- **Tutorials** - Step-by-step guides and how-tos
-- **Projects** - Updates on my current projects
-- **Resources** - Useful tools and learning materials
-- **Reflections** - Thoughts on technology and development
-
-Stay tuned for more content!
+Check out my recent blog posts below for technical insights and lessons learned from working with AI systems at scale.

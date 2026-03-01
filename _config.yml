@@ -1,11 +1,12 @@
-title: My GitHub Pages Site
-email: your-email@example.com
+title: Anh Vong Ho - Data Scientist
+email: hoanhvong.cv@gmail.com
 description: >-
-  A personal website built with Jekyll and hosted on GitHub Pages.
+  Data scientist with 6.5+ years of experience bridging innovative research and real-world
+  industry impact. Building and deploying robust AI products that serve millions of users.
 baseurl: ""
 url: ""
-twitter_username: username
-github_username: username
+twitter_username:
+github_username: anhvongho
 
 # Build settings
 markdown: kramdown

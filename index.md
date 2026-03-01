@@ -3,11 +3,20 @@ layout: home
 title: Home
 ---
 
-Welcome to my personal website! This site is built with Jekyll and hosted on GitHub Pages.
+# Welcome!
 
-## About This Site
+I'm **Anh Vong Ho**, a Data Scientist with 6.5+ years of experience building and deploying AI products that serve millions of users at scale.
 
-This is a demonstration of how to create and publish a website using Jekyll and GitHub Pages. The site includes multiple pages and posts to showcase different features of Jekyll.
+## What I Do
+
+I bridge innovative research and real-world industry impact, specializing in:
+
+- **Machine Learning Engineering**: Building robust, production-ready ML systems
+- **MLOps & Infrastructure**: Designing scalable ML platforms and data pipelines
+- **NLP & Computer Vision**: From research publications to deployed solutions
+- **Cloud Architecture**: Optimizing costs while maintaining high availability
+
+Currently a Senior Data Scientist at **Manabie**, previously at **Momo e-wallet**, delivering low-latency, high-availability AI solutions in both fintech and edtech environments.
 
 ## Recent Posts
 
